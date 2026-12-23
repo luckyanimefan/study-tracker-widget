@@ -98,7 +98,7 @@ export default function Home() {
           padding: 19px 20px;
           border-radius: 10px;
           background: #F7CFE1;
-          color: #795D69;
+          color: #000000;
           font-family: inherit;
         }
 
@@ -119,12 +119,12 @@ export default function Home() {
         }
 
         .label {
-          color: #795D69;
+          color: #000000;
           font-weight: 400;
         }
 
         .value {
-          color: #795D69;
+          color: #000000;
           font-size: 14px;
           font-weight: 600;
           white-space: nowrap;
@@ -146,7 +146,7 @@ export default function Home() {
         .error {
           margin-top: 10px;
           font-size: 11px;
-          color: #9B536E;
+          color: #000000;
         }
       `}</style>
     </main>
