@@ -97,7 +97,7 @@ export default function Home() {
           min-height: 94px;
           padding: 19px 20px;
           border-radius: 10px;
-          background: #FCE4EC;
+          background: #FFF0F5;
           color: #000000;
           font-family: monospace;
         }
@@ -128,7 +128,7 @@ export default function Home() {
           color: #000000;
           font-family: monospace;
           font-size: 14px;
-          font-weight: 600;
+          font-weight: 400;
           white-space: nowrap;
           font-variant-numeric: tabular-nums;
         }
