@@ -75,11 +75,11 @@ export default function Home() {
         )}
       </div>
 
-      <img
-        className="miffy"
-        src="https://i.pinimg.com/736x/c2/07/f2/c207f2de1f372d92bbcff760b561e897.jpg"
-        alt="Miffy decoration"
-      />
+<img
+  className="miffy"
+  src="/b.png"
+  alt="Miffy decoration"
+/>
 
       <style jsx>{`
         .canvas {
@@ -88,7 +88,7 @@ export default function Home() {
           width: 100%;
           padding: 0 18px 18px 0;
           overflow: visible;
-          font-family: inherit;
+          font-family: monospace;
         }
 
         .widget {
@@ -97,9 +97,9 @@ export default function Home() {
           min-height: 94px;
           padding: 19px 20px;
           border-radius: 10px;
-          background: #F7CFE1;
+          background: #FCE4EC;
           color: #000000;
-          font-family: inherit;
+          font-family: monospace;
         }
 
         .totals {
@@ -120,11 +120,13 @@ export default function Home() {
 
         .label {
           color: #000000;
+          font-family: monospace;
           font-weight: 400;
         }
 
         .value {
           color: #000000;
+          font-family: monospace;
           font-size: 14px;
           font-weight: 600;
           white-space: nowrap;
@@ -145,6 +147,7 @@ export default function Home() {
 
         .error {
           margin-top: 10px;
+          font-family: monospace;
           font-size: 11px;
           color: #000000;
         }
