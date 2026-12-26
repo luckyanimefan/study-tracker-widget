@@ -33,8 +33,8 @@ export default function Home() {
 
         if (active) {
           setTotals({
-            studyTime: formatTime(data.studyTime),
-            breakTime: formatTime(data.breakTime),
+            formatTime(data.studyTime),
+            formatTime(data.breakTime),
           });
           setError(false);
         }
