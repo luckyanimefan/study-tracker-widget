@@ -102,21 +102,22 @@ export default function Home() {
           font-family: monospace;
         }
 
-        .totals {
-          display: flex;
-          flex-direction: column;
-          gap: 17px;
-          width: calc(100% - 65px);
-        }
+.totals {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  width: calc(100% - 65px);
+  text-align: center;
+}
 
-        .total-row {
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          gap: 10px;
-          font-size: 14px;
-          line-height: 1.4;
-        }
+.total-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
 
         .label {
           color: #000000;
