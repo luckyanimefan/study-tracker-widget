@@ -33,8 +33,8 @@ export default function Home() {
 
         if (active) {
           setTotals({
-            formatTime(data.studyTime),
-            formatTime(data.breakTime),
+            studyTime: formatTime(data.studyTime),
+            breakTime: formatTime(data.breakTime),
           });
           setError(false);
         }
@@ -58,7 +58,7 @@ export default function Home() {
       <div className="widget">
         <div className="totals">
           <div className="total-row">
-            <span className="label">Study Time</span>
+         
             <span className="value">{totals.studyTime}</span>
           </div>
 
