@@ -63,7 +63,7 @@ export default function Home() {
           </div>
 
           <div className="total-row">
-            <span className="label">Break Time</span>
+            
             <span className="value">{totals.breakTime}</span>
           </div>
         </div>
